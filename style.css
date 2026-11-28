@@ -1061,3 +1061,11 @@ input:focus-visible {
         height: 210px;
     }
 }
+.footer .demo-note {
+    max-width: 650px;
+    margin: 12px auto 0;
+    color: #8ca2bd;
+    font-size: 12px;
+    line-height: 1.8;
+    text-align: center;
+}
