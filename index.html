@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VELTRIX TechStore - Katalog produk teknologi modern.">
+    <title>VELTRIX TechStore | Online Catalog</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">
+                VELTRIX<span>.</span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home">Beranda</a>
+                <a href="#catalog">Katalog</a>
+                <a href="#about">Tentang</a>
+                <a href="#contact">Kontak</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="cart-button" id="cartButton">
+                    Keranjang <span id="cartCount">0</span>
+                </button>
+
+                <button class="menu-button" id="menuButton" aria-label="Buka menu">
+                    ☰
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <span class="eyebrow">MODERN TECHNOLOGY STORE</span>
+
+                    <h1>
+                        Temukan Teknologi
+                        <span>Terbaik Untukmu.</span>
+                    </h1>
+
+                    <p>
+                        Jelajahi pilihan produk teknologi dan aksesoris
+                        dengan pengalaman katalog yang praktis dan modern.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#catalog" class="btn-primary">
+                            Jelajahi Produk →
+                        </a>
+                        <a href="#about" class="btn-secondary">
+                            Tentang Kami
+                        </a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div>
+                            <strong>20+</strong>
+                            <span>Produk Demo</span>
+                        </div>
+                        <div>
+                            <strong>5</strong>
+                            <span>Kategori</span>
+                        </div>
+                        <div>
+                            <strong>100%</strong>
+                            <span>Digital Catalog</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="hero-glow"></div>
+                    <div class="hero-product">
+                        <span class="product-tag">FEATURED COLLECTION</span>
+                        <div class="hero-device">V</div>
+                        <h3>Technology Meets Lifestyle</h3>
+                        <p>Explore the latest collection</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BENEFITS -->
+        <section class="benefits">
+            <div class="container benefits-grid">
+                <div class="benefit-item">
+                    <span>✦</span>
+                    <div>
+                        <h3>Produk Pilihan</h3>
+                        <p>Katalog produk terkurasi</p>
+                    </div>
+                </div>
+
+                <div class="benefit-item">
+                    <span>⌕</span>
+                    <div>
+                        <h3>Mudah Dicari</h3>
+                        <p>Pencarian lebih praktis</p>
+                    </div>
+                </div>
+
+                <div class="benefit-item">
+                    <span>◈</span>
+                    <div>
+                        <h3>Tampilan Modern</h3>
+                        <p>Nyaman di berbagai perangkat</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATALOG -->
+        <section class="catalog section" id="catalog">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">OUR COLLECTION</span>
+                    <h2>Jelajahi <span>Katalog Produk</span></h2>
+                    <p>Temukan produk teknologi sesuai kebutuhanmu.</p>
+                </div>
+
+                <div class="catalog-controls">
+                    <div class="search-box">
+                        <input
+                            type="search"
+                            id="searchInput"
+                            placeholder="Cari produk..."
+                            aria-label="Cari produk"
+                        >
+                    </div>
+
+                    <div class="category-list" id="categoryList">
+                        <button class="category-btn active" data-category="Semua">Semua</button>
+                        <button class="category-btn" data-category="Laptop">Laptop</button>
+                        <button class="category-btn" data-category="Aksesoris">Aksesoris</button>
+                        <button class="category-btn" data-category="Audio">Audio</button>
+                        <button class="category-btn" data-category="Gaming">Gaming</button>
+                    </div>
+                </div>
+
+                <div class="product-grid" id="productGrid">
+                    <!-- Produk akan ditampilkan oleh JavaScript -->
+                </div>
+
+                <div class="empty-state" id="emptyState" hidden>
+                    <h3>Produk tidak ditemukan</h3>
+                    <p>Coba gunakan kata pencarian atau kategori lain.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="about section" id="about">
+            <div class="container about-content">
+                <div>
+                    <span class="eyebrow">ABOUT OUR STORE</span>
+                    <h2>Pengalaman Katalog yang <span>Lebih Praktis.</span></h2>
+                </div>
+
+                <p>
+                    VELTRIX TechStore merupakan proyek demonstrasi katalog
+                    produk digital yang dirancang untuk memperlihatkan
+                    bagaimana bisnis dapat menampilkan produk secara
+                    terstruktur, menarik, dan mudah dijelajahi.
+                </p>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact section" id="contact">
+            <div class="container contact-box">
+                <span class="eyebrow">NEED MORE INFORMATION?</span>
+                <h2>Tertarik dengan Produk Kami?</h2>
+                <p>Hubungi kami untuk mendapatkan informasi lebih lanjut.</p>
+                <a href="https://www.instagram.com/veltrixdigital.id/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn-primary">
+                    Hubungi Kami →
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- CART DIALOG -->
+    <dialog id="cartDialog" class="cart-dialog">
+        <div class="dialog-header">
+            <h2>Keranjang Demo</h2>
+            <button id="closeCart" class="close-button" aria-label="Tutup">×</button>
+        </div>
+
+        <div id="cartItems" class="cart-items"></div>
+
+        <div class="cart-footer">
+            <strong>Total: <span id="cartTotal">Rp0</span></strong>
+            <button id="clearCart" class="btn-secondary">Kosongkan Keranjang</button>
+            <p class="demo-note">Ini hanya simulasi keranjang, belum terhubung ke sistem pemesanan.</p>
+        </div>
+    </dialog>
+
+
+<dialog class="detail-dialog" id="detailDialog">
+    <button class="detail-close" id="closeDetail" aria-label="Tutup">
+      &times ;
+    </button>
+
+    <div class="detail-content" id="detailContent">
+        <!-- Detail produk akan ditampilkan melalui JavaScript -->
+    </div>
+</dialog>
+
+
+
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#home" class="logo">VELTRIX<span>.</span></a>
+            <p>© 2026 VELTRIX TechStore. Demo project by VELTRIX DIGITAL.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
